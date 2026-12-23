@@ -1,6 +1,10 @@
 # Netcatty plugin examples
 
-Development-only examples for Netcatty plugin acceptance testing. These are not production tools or stable-app compatibility claims.
+## GPUI plugin development
+
+[Download the GPUI SDK 0.2.0 starter kit](https://github.com/binaricat/netcatty-plugin-examples/releases/download/gpui-sdk-v0.2.0/netcatty-gpui-sdk-0.2.0.zip) · [Quick start / 中文指南](gpui/README.md)
+
+The GPUI tools and their source under `gpui/` are GPL-3.0-or-later. The original acceptance examples below target the earlier plugin API.
 
 ## Marketplace acceptance example
 
@@ -25,4 +29,4 @@ The reviewed package bytes were created with the static Netcatty plugin CLI from
 
 ## License
 
-MIT; see [LICENSE](LICENSE).
+The original examples use the [MIT license](LICENSE). The GPUI SDK and tooling use [GPL-3.0-or-later](gpui/LICENSE).

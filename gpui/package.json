@@ -1,0 +1,19 @@
+{
+  "name": "netcatty-gpui-plugin-tools",
+  "private": true,
+  "version": "0.2.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @netcatty/plugin-contract && npm run build -w @netcatty/plugin-sdk && npm run build -w @netcatty/plugin-cli",
+    "bundle": "npm run build && node bundle.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "esbuild": "0.27.2",
+    "@types/node": "25.2.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  }
+}

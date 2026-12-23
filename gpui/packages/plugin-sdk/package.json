@@ -1,0 +1,63 @@
+{
+  "name": "@netcatty/plugin-sdk",
+  "version": "0.2.0",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "files": [
+    "dist",
+    "view"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./view/netcatty.css": "./view/netcatty.css",
+    "./host-react": {
+      "types": "./dist/hostReact.d.ts",
+      "import": "./dist/hostReact.js"
+    },
+    "./host-dom": {
+      "types": "./dist/hostDom.d.ts",
+      "import": "./dist/hostDom.js"
+    },
+    "./semantic-gpui": {
+      "types": "./dist/gpui.d.ts",
+      "import": "./dist/gpui.js"
+    },
+    "./semantic": {
+      "types": "./dist/gpui.d.ts",
+      "import": "./dist/gpui.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node build-gpui.mjs"
+  },
+  "dependencies": {
+    "@netcatty/plugin-contract": "0.2.0",
+    "@remote-dom/core": "^1.12.0",
+    "react-reconciler": "0.33.0"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "peerDependenciesMeta": {
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/react-reconciler": "0.33.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/binaricat/netcatty-plugin-examples.git",
+    "directory": "gpui/packages/plugin-sdk"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
